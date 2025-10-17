@@ -8,6 +8,11 @@ class AppTextStyle {
     fontWeight: FontWeight.w600,
     color: AppColors.kGreenButtonColor,
   );
+  static TextStyle kGreen20W600 = TextStyle(
+    fontSize: 20.sp,
+    fontWeight: FontWeight.w600,
+    color: AppColors.kGreenButtonColor,
+  );
   static TextStyle kGrey14W400 = TextStyle(
     fontSize: 14.sp,
     fontWeight: FontWeight.w400,
@@ -17,6 +22,5 @@ class AppTextStyle {
     fontSize: 16.sp,
     fontWeight: FontWeight.w500,
     color: AppColors.kWhiteColor,
-    fontStyle: FontStyle.normal,
   );
 }
