@@ -12,7 +12,7 @@ class CustomAppBarTitle extends StatelessWidget {
       children: [
         Text(
           "Discover The Best\nFurniture.",
-          style: AppTextStyle.kGreen26W600.copyWith(fontSize: 20.sp),
+          style: AppTextStyle.fontGreen26W600.copyWith(fontSize: 20.sp),
         ),
         Spacer(),
         CircleAvatar(
