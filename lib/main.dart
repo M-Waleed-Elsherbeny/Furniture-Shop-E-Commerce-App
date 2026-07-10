@@ -32,7 +32,6 @@ class MyApp extends StatelessWidget {
               seedColor: AppColors.kGreenButtonColor,
             ),
           ),
-
           home: child,
         );
       },

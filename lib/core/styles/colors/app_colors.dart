@@ -9,4 +9,5 @@ class AppColors {
   static const kYellowColor = Color(0xFFFBE7A0);
   static const kRedColor = Color(0xFFFF0404);
   static const kWhiteColor = Color(0xFFFFFFFF);
+  static const kBlackColor = Color(0xFF000000);
 }

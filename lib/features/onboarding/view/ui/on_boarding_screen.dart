@@ -27,17 +27,17 @@ class OnBoardingScreen extends StatelessWidget {
               children: [
                 Text(
                   "Enjoy Your Online\nShopping.",
-                  style: AppTextStyle.kGreen26W600,
+                  style: AppTextStyle.fontGreen26W600,
                 ),
                 heightSpace(17),
                 Text(
                   "Browser through all categories and shop the best furniture for your dream house",
-                  style: AppTextStyle.kGrey14W400,
+                  style: AppTextStyle.fontGrey14W400,
                 ),
                 heightSpace(20),
                 CustomButton(
                   text: "Get Started",
-                  textStyle: AppTextStyle.kWhite16W500,
+                  textStyle: AppTextStyle.fontWhite16W500,
                   onPressed: () {
                     Navigator.pushReplacement(
                       context,
