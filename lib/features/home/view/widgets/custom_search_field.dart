@@ -11,6 +11,7 @@ class CustomSearchField extends StatelessWidget {
   Widget build(BuildContext context) {
     return TextField(
       cursorColor: AppColors.kGreenButtonColor,
+      onTapOutside: (event) => FocusScope.of(context).unfocus(),
       decoration: InputDecoration(
         filled: true,
         fillColor: AppColors.kWhiteColor,
