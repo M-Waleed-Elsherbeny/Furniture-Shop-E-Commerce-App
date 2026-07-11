@@ -1,11 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:furniture_shop/core/functions/spacer.dart';
-import 'package:furniture_shop/core/styles/colors/app_colors.dart';
-import 'package:furniture_shop/core/styles/fonts/app_text_style.dart';
-import 'package:furniture_shop/core/styles/images/app_assets.dart';
-import 'package:furniture_shop/core/widgets/custom_button.dart';
-import 'package:furniture_shop/features/home/view/ui/home_screen.dart';
+import '../../../../core/functions/spacer.dart';
+import '../../../../core/styles/colors/app_colors.dart';
+import '../../../../core/styles/fonts/app_text_style.dart';
+import '../../../../core/styles/images/app_assets.dart';
+import '../../../../core/widgets/custom_button.dart';
+import '../../../../core/widgets/custom_text.dart';
+import '../../../home/view/ui/home_screen.dart';
 
 class OnBoardingScreen extends StatelessWidget {
   const OnBoardingScreen({super.key});
@@ -25,12 +26,12 @@ class OnBoardingScreen extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.start,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
+                CustomText(
                   "Enjoy Your Online\nShopping.",
                   style: AppTextStyle.fontGreen26W600,
                 ),
                 heightSpace(17),
-                Text(
+                CustomText(
                   "Browser through all categories and shop the best furniture for your dream house",
                   style: AppTextStyle.fontGrey14W400,
                 ),

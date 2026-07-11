@@ -1,9 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:furniture_shop/core/functions/spacer.dart';
-import 'package:furniture_shop/core/styles/colors/app_colors.dart';
-import 'package:furniture_shop/core/styles/fonts/app_text_style.dart';
-import 'package:furniture_shop/features/home/models/products_model.dart';
+import '../../../../core/functions/spacer.dart';
+import '../../../../core/styles/colors/app_colors.dart';
+import '../../../../core/styles/fonts/app_text_style.dart';
+import '../../../../core/widgets/custom_text.dart';
+import '../../models/products_model.dart';
 
 class CustomProductCards extends StatelessWidget {
   const CustomProductCards({super.key, required this.productsModel});
@@ -50,12 +51,12 @@ class CustomProductCards extends StatelessWidget {
                               borderRadius: BorderRadius.circular(10.r),
                             ),
                             alignment: Alignment.center,
-                            child: Text(
+                            child: CustomText(
                               "NEW",
                               style: AppTextStyle.fontWhite10W400,
                             ),
                           ),
-                          Spacer(),
+                          const Spacer(),
                           Container(
                             width: 35.w,
                             height: 20.h,
@@ -64,7 +65,7 @@ class CustomProductCards extends StatelessWidget {
                               borderRadius: BorderRadius.circular(10.r),
                             ),
                             alignment: Alignment.center,
-                            child: Text(
+                            child: CustomText(
                               "⭐${productsModel.rating}",
                               style: AppTextStyle.fontYellow10W400,
                             ),
@@ -76,20 +77,20 @@ class CustomProductCards extends StatelessWidget {
                 ),
               ),
               heightSpace(13),
-              Text(productsModel.title, style: AppTextStyle.fontBlack16W600),
+              CustomText(productsModel.title, style: AppTextStyle.fontBlack16W600),
               heightSpace(5),
-              Text(
+              CustomText(
                 productsModel.category,
                 style: AppTextStyle.fontGrey14W400.copyWith(fontSize: 12.sp),
               ),
-              Spacer(),
+              const Spacer(),
               Row(
                 children: [
-                  Text(
+                  CustomText(
                     "\$${productsModel.price}",
                     style: AppTextStyle.fontBlack16W600,
                   ),
-                  Spacer(),
+                  const Spacer(),
                   IconButton(
                     onPressed: () {},
                     icon: Icon(

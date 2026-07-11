@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:furniture_shop/core/styles/colors/app_colors.dart';
-import 'package:furniture_shop/features/onboarding/view/ui/on_boarding_screen.dart';
+import 'core/styles/colors/app_colors.dart';
+import 'features/onboarding/view/ui/on_boarding_screen.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 void main() async {

@@ -1,4 +1,4 @@
-import 'package:furniture_shop/core/styles/images/app_assets.dart';
+import '../../../core/styles/images/app_assets.dart';
 
 class ProductsModel {
   final String image, title, category;

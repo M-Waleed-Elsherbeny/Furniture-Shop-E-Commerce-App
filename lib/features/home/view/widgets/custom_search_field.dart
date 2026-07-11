@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:furniture_shop/core/functions/spacer.dart';
-import 'package:furniture_shop/core/styles/colors/app_colors.dart';
-import 'package:furniture_shop/core/styles/images/app_assets.dart';
+import '../../../../core/functions/spacer.dart';
+import '../../../../core/styles/colors/app_colors.dart';
+import '../../../../core/styles/images/app_assets.dart';
 
 class CustomSearchField extends StatelessWidget {
   const CustomSearchField({super.key});
@@ -24,7 +24,7 @@ class CustomSearchField extends StatelessWidget {
         ),
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(10.r),
-          borderSide: BorderSide(color: AppColors.kGreyColor),
+          borderSide: const BorderSide(color: AppColors.kGreyColor),
         ),
         prefixIcon: Icon(
           Icons.search,
@@ -40,7 +40,7 @@ class CustomSearchField extends StatelessWidget {
           ],
         ),
         hintText: "Search",
-        hintStyle: TextStyle(color: AppColors.kGreenButtonColor),
+        hintStyle: const TextStyle(color: AppColors.kGreenButtonColor),
       ),
     );
   }

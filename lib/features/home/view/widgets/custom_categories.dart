@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:furniture_shop/core/styles/colors/app_colors.dart';
-import 'package:furniture_shop/core/styles/fonts/app_text_style.dart';
+import '../../../../core/styles/colors/app_colors.dart';
+import '../../../../core/styles/fonts/app_text_style.dart';
+import '../../../../core/widgets/custom_text.dart';
 
 class CustomCategories extends StatelessWidget {
   const CustomCategories({
@@ -18,7 +19,7 @@ class CustomCategories extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return AnimatedContainer(
-      duration: Duration(milliseconds: 600),
+      duration: const Duration(milliseconds: 600),
       curve: Curves.easeInOut,
       height: 35.h,
       decoration: BoxDecoration(
@@ -29,7 +30,7 @@ class CustomCategories extends StatelessWidget {
       ),
       alignment: Alignment.center,
       padding: EdgeInsets.symmetric(horizontal: 21.w, vertical: 8.h),
-      child: Text(
+      child: CustomText(
         categoriesItems[index],
         style: isSelected
             ? AppTextStyle.fontWhite16W500.copyWith(fontWeight: FontWeight.w600)
