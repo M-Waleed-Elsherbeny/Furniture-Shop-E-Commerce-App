@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:furniture_shop/core/styles/colors/app_colors.dart';
+import '../styles/colors/app_colors.dart';
+import 'custom_text.dart';
 
 class CustomButton extends StatelessWidget {
   const CustomButton({
@@ -27,7 +28,7 @@ class CustomButton extends StatelessWidget {
           borderRadius: BorderRadius.circular(30.r),
         ),
         alignment: Alignment.center,
-        child: Text(text, style: textStyle),
+        child: CustomText(text, style: textStyle),
       ),
     );
   }
